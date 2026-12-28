@@ -1,0 +1,8 @@
+Discrete activation products verified.
+harmonic 2008 updates and stopping test verified.
+harmonic_015_mean 1333 updates and stopping test verified.
+harmonic_015_sum 5000 updates and stopping test verified.
+Initial harmonic directional checks passed.
+Six population histories checked at six updates each using central differences.
+All endpoints, transitions and final losses verified.
+Pooled RMSE, MAE and maximum 0.004772806901360527 0.004286590148747267 0.007416057975124624

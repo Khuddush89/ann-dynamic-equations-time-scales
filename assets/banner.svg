@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="45%" stop-color="#3b5bdb"/>
+      <stop offset="80%" stop-color="#0ca678"/>
+      <stop offset="100%" stop-color="#e8590c"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="220" rx="18" fill="url(#bg)"/>
+  <!-- Decorative time-scale wave & discrete nodes -->
+  <path d="M0,175 Q140,120 280,165 T560,150 T840,170 T1100,135 L1100,220 L0,220 Z" fill="url(#wave)"/>
+  <g fill="#ffffff" opacity="0.22">
+    <circle cx="90" cy="45" r="4"/><circle cx="150" cy="45" r="6"/><circle cx="240" cy="45" r="4"/>
+    <circle cx="880" cy="180" r="5"/><circle cx="950" cy="165" r="7"/><circle cx="1020" cy="150" r="5"/>
+  </g>
+  <text x="550" y="76" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">
+    Artificial Neural Network Methods for Dynamic Equations on Time Scales
+  </text>
+  <text x="550" y="114" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#e0f2fe">
+    A Delta-Derivative Backpropagation Approach  •  Code, Static Figures &amp; Motion Plots
+  </text>
+  <text x="550" y="156" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#fef3c7">
+    Mahammad Khuddush  •  Svetlin G. Georgiev  •  Praveen Agarwal
+  </text>
+</svg>
